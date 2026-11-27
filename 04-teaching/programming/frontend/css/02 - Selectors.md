@@ -82,12 +82,12 @@ Elementlarning joylashuviga qarab tanlash mumkin:
 ```css
 /* Descendant: .card ichidagi barcha p lar */
 main p {
-  line-height: 1.6;
+  color: red;
 }
 
 /* Child: faqat .card ning bevosita farzandi bo’lgan p lar */
 main > p {
-  margin-top: 0;
+  color: blue;
 }
 ```
 
