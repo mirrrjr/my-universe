@@ -12,7 +12,8 @@
 
 ---
 
-## 1. Flexbox asoslari va atamalar
+## 1. Fl
+++exbox asoslari va atamalar
 
 Flexbox ishga tushishi uchun ota elementga `display: flex` yoziladi. Shundan keyin uning bevosita farzandlari **flex elementlarga** aylanadi.
 
