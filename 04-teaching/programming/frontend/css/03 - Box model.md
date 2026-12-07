@@ -205,3 +205,110 @@ Bu misolda `box-sizing` qo'yilgani uchun karta aniq 320px kenglikda bo'ladi, pad
 - [[Flexbox]]: qutilarni bir o'lchamda joylashtirish
 - [[Grid]]: qutilarni ikki o'lchamda joylashtirish
 - [[Responsiv dizayn]]: turli ekranlarda qutilar o'lchamini moslash
+
+# Padding, Border va Margin: Mashq
+
+Rasmlardagi shorthand yozuvlarga asoslangan mashq. Maqsad: qisqa yozuv (shorthand) tartibini tushunish va hisoblashni mashq qilish.
+
+**Eslatma:** Rasmlardagi Border bo'limida 3 va 4-punktlarning izohi "top, bottom, left, right" deb yozilgan, lekin bu yerda `border-left` va `border-top-*` ko'rsatilgan. Izohni "border-left" va "border-top" ga o'zgartirish tavsiya etiladi.
+
+## Boshlang'ich kod
+
+**index.html**
+
+```html
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Shorthand mashqi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="box box-a">A</div>
+  <div class="box box-b">B</div>
+  <div class="box box-c">C</div>
+  <div class="box box-d">D</div>
+</body>
+</html>
+```
+
+**style.css**
+
+```css
+.box {
+  width: 200px;
+  background-color: #e0f7fa;
+  margin-bottom: 10px;
+}
+/* Quyidagi topshiriqlarni shu yerda bajaring */
+```
+
+## 1-topshiriq: Padding shorthand
+
+Har bir klassga quyidagi padding qiymatlarini bering va natijani oldindan taxmin qiling:
+
+- `.box-a` → `padding: 20px;`
+- `.box-b` → `padding: 20px 10px;`
+- `.box-c` → `padding: 20px 10px 30px;`
+- `.box-d` → `padding: 20px 10px 15px 30px;`
+
+**Savol:** Har bir qiymat qaysi tomonga tegishli? Tartibni yozing (top, right, bottom, left).
+
+## 2-topshiriq: Border
+
+`.box-a` ga `border: 2px solid blue;` bering.
+
+`.box-b` ga quyidagilarni alohida (longhand) yozing:
+
+- `border-width: 5px;`
+- `border-style: ridge;`
+- `border-color: yellow;`
+
+`.box-c` ga faqat chap tomonga chegara bering: `border-left: 2px solid blue;`
+
+## 3-topshiriq: Margin shorthand
+
+Quyidagi margin qiymatlarini bering:
+
+- `.box-a` → `margin: 20px;`
+- `.box-b` → `margin: 20px 10px;`
+- `.box-c` → `margin: 20px 10px 30px;`
+- `.box-d` → `margin: 0 auto;`
+
+**Savol:** `margin: 0 auto;` nima qiladi va nima uchun bu usul elementni markazga joylashtiradi? (Ishlashi uchun elementga `width` berilgan bo'lishi kerak.)
+
+## 4-topshiriq: Hisoblash
+
+`.box-d` klassiga quyidagilarni bering:
+
+- `width: 200px;`
+- `padding: 20px 10px 15px 30px;`
+- `border: 2px solid black;`
+- `margin: 20px 10px;`
+
+**Savollar:**
+
+1. Quti kontentining kengligi necha piksel? (Brauzerda ko'rinadigan matn maydoni.)
+2. Chap va o'ng padding yig'indisi necha piksel?
+3. Quti (kontent + padding + border) ning umumiy kengligi necha piksel?
+4. Gorizontal bo'yicha quti sahifada jami qancha joy egallaydi (margin bilan birga)?
+
+## Javoblar
+
+**1-topshiriq:**
+
+- `padding: 20px 10px 15px 30px;` → top: 20px, right: 10px, bottom: 15px, left: 30px
+- 3 qiymat: top = 20px, left va right = 10px, bottom = 30px
+- 2 qiymat: top va bottom = 20px, left va right = 10px
+
+**3-topshiriq:**
+
+- `margin: 0 auto;` ga o'xshash qisqa yozuvda birinchi qiymat top/bottom, ikkinchisi left/right. `auto` esa chap va o'ng margin ni teng qilib, elementni gorizontal markazlashtiradi.
+
+**4-topshiriq** (`box-sizing` default `content-box` deb hisoblanadi):
+
+1. Kontent kengligi: 200px
+2. Chap + o'ng padding: 30px + 10px = 40px
+3. Umumiy kenglik: 200 + 40 (padding) + 4 (border: 2px chap va o'ng) = 244px
+4. Margin bilan birga gorizontal joy: 244 + 10 + 10 (margin) = 264px
