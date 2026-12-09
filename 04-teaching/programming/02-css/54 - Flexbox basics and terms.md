@@ -258,10 +258,10 @@ Elementning bo'sh joy taqsimlanishidan oldingi asosiy o'lchami. Default: `auto` 
 
 ## 7. Amaliy mashqlar
 
-- [ ] Uchta kartochkani bir qatorda, orasi teng bo'lib joylashtiring (`justify-content: space-between`).
-- [ ] Konteynerni ekran o'rtasiga vertikal va gorizontal markazlang.
-- [ ] 10 ta elementni `flex-wrap: wrap` bilan yozing va torroq ekranda ko'rinishini kuzating.
-- [ ] Sidebar (250px, `flex-shrink: 0`) va asosiy kontent (`flex-grow: 1`) layoutini yasang.
+- [x] Uchta kartochkani bir qatorda, orasi teng bo'lib joylashtiring (`justify-content: space-between`).
+- [x] Konteynerni ekran o'rtasiga vertikal va gorizontal markazlang.
+- [x] 10 ta elementni `flex-wrap: wrap` bilan yozing va torroq ekranda ko'rinishini kuzating.
+- [x] Sidebar (250px, `flex-shrink: 0`) va asosiy kontent (`flex-grow: 1`) layoutini yasang.
 - [ ] `order` yordamida mobil versiyada sarlavhani birinchi qilib ko'rsating.
 - [ ] Bitta elementni `align-self: flex-end` bilan qatordan ajratib ko'ring.
 - [ ] Shu mashqlarni [[#8. Tipik xatolar|tipik xatolar]] bo'limidagi tekshiruvlar bilan solishtiring.
