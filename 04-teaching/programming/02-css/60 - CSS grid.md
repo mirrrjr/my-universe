@@ -175,7 +175,7 @@ Eng o'qiladigan usul, sahifa maketini "chizib" ko'rsatadi:
 
 ---
 
-## 7. Hizalash
+## 7. Tekkizlash
 
 ### Katakcha ichida
 
