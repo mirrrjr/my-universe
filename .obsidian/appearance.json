@@ -4,7 +4,7 @@
   "monospaceFontFamily": "JetBrainsMono Nerd Font Mono",
   "theme": "system",
   "cssTheme": "Catppuccin",
-  "showRibbon": false,
+  "showRibbon": true,
   "showViewHeader": true,
   "nativeMenus": false
 }
